@@ -12,14 +12,14 @@ sid@github ~> fetch
 ┌──────────────────────────────────────────────────────────────┐
 │ Name      : Siddhant Shekhar (Sid)                           │
 │ Focus     : NLP • CV • Agentic Systems • Backend Systems     │
-│ Stack     : Python • C++ • AWS                               │
+│ Stack     : Python • C++ • SQL                               │
 │ Motto     : don't chicken it, or chicken it well             │
 │ Extra     : Visca Barça                                      │
 └──────────────────────────────────────────────────────────────┘
 ```
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=900&color=FF4D6D&center=true&vCenter=true&width=900&lines=sid%40github+~%3E+init+ml-systems;sid%40github+~%3E+train+it+%2B+mf;sid%40github+~%3E+build+agentic+pipelines;sid%40github+~%3E+visca+barca" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=900&color=FF4D6D&center=true&vCenter=true&width=900&lines=sid%40github+~%3E+init+ml-systems;sid%40github+~%3E+train+it+mf;sid%40github+~%3E+build+agentic+pipelines;sid%40github+~%3E+visca+barca" alt="Typing SVG" />
 </div>
 
 ---
