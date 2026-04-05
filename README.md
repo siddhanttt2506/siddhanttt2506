@@ -10,7 +10,7 @@ sid@github ~> fetch
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│ Name      : Siddhant Shekhar (Sid)                           │
+│ Name      : Siddhant (Sid)                                   │
 │ Focus     : NLP • CV • Agentic Systems • Backend Systems     │
 │ Stack     : Python • C++ • SQL                               │
 │ Motto     : don't chicken it, or chicken it well             │
